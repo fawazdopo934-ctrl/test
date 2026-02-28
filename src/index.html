@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Liste des étudiants</title>
+    <link rel="stylesheet" href="output.css" />
+  </head>
+  <style>
+    .table-responsive table th,
+    .table-responsive table td {
+      border: 2px solid blue;
+      padding: 5px;
+    }
+    .table-responsive {
+      overflow: visible;
+      overflow-x: scroll;
+    }
+  </style>
+  <body>
+    <div class="max-w-8/10 mx-auto my-8 shadow-lg rounded-lg p-7">
+      <h4 class="text-3xl font-bold">
+        Liste des étudiants
+        <a
+          href=""
+          class="bg-blue-700 p-2 sm:float-end border-0 rounded-lg hover:bg-blue-900 text-white text-xl"
+          >Ajouter</a
+        >
+      </h4>
+      <div class="mt-12 table-responsive">
+        <table class="table-auto text-center w-full">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Nom</th>
+              <th>Prénom</th>
+              <th>Téléphone</th>
+              <th>Email</th>
+              <th>Adresse</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>John</td>
+              <td>Doe</td>
+              <td>99887766</td>
+              <td>john@gmail.com</td>
+              <td>Londone</td>
+              <td>
+                <div class="flex gap-2 justify-center">
+                  <a
+                    href=""
+                    class="text-white bg-sky-500 text-xs p-2 rounded-xl"
+                    >Voir</a
+                  >
+                  <a
+                    href=""
+                    class="text-white bg-blue-500 text-xs p-2 rounded-xl"
+                    >Modifier</a
+                  >
+                  <a
+                    href=""
+                    class="text-white bg-red-500 text-xs p-2 rounded-xl"
+                    >Supprimer</a
+                  >
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </body>
+</html>
